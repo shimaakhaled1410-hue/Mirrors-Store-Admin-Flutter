@@ -4,7 +4,13 @@ The **back-office app** for the SH&M Mirrors Store. It lets the shop owner manag
 
 It is the second half of a two-app system: customers place orders in **[SH&M Mirrors Store](../mirrors-store-app)**, and this app reads and updates the same Firestore `orders` collection.
 
-<!-- Add screenshots here (orders list, status sheet, production summary) -->
+## 📸 App Showcase
+
+### Manage every order in real time
+![Order management](docs/screenshots/01-orders.jpg)
+
+### Production planner & settings
+![Production planner and settings](docs/screenshots/02-production.jpg)
 
 ---
 
@@ -21,6 +27,7 @@ It is the second half of a two-app system: customers place orders in **[SH&M Mir
 - Aggregates every order that is **deposit-confirmed or in preparation** into one production list.
 - Items are grouped by **category + sub-category + dimensions** and summed across orders, so the workshop sees "how many of each size to make", sorted by quantity.
 - Each line keeps the **list of related order IDs**, and the screen shows total units and the number of active orders.
+- **Share the production summary on WhatsApp** in one tap, as a formatted message listing each size, type and quantity, ready to send to the workshop.
 
 ### ⚙️ Settings
 - Arabic / English (RTL) and light / dark themes, persisted locally.
