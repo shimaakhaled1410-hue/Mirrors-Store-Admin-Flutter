@@ -1,3 +1,4 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../core/utils/whatsapp_helper.dart';
@@ -209,6 +210,15 @@ void _showSettingsDialog(BuildContext context) {
                       }
                     },
                   ),
+                ),
+                const Divider(),
+                ListTile(
+                  leading: const Icon(Icons.logout),
+                  title: Text(isArabic ? 'تسجيل الخروج' : 'Sign out'),
+                  onTap: () async {
+                    Navigator.pop(ctx);
+                    await FirebaseAuth.instance.signOut();
+                  },
                 ),
               ],
             ),
